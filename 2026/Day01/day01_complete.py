@@ -18,6 +18,6 @@ from math import prod
 with open('day01.txt') as f:
     A = [int(a.strip()) for a in f.readlines()]
 
-a = prod([i for i in sorted(set(A), key=A.count)[:3]])
-b = prod([i for i in sorted(set(A), key=A.count)[-3:]])
+a = prod(sorted(set(A), key=A.count)[:3])
+b = prod(sorted(set(A), key=A.count)[-3:])
 print(a, b)

@@ -16,6 +16,7 @@ Part 2:
 with open('day01.txt') as f:
     A = f.readlines()
     A = [a.strip() for a in A]
+    A = [int(a) for a in A]
 
 # Part 1
 counts = {}
