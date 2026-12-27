@@ -8,15 +8,16 @@ simplifying and optimising it in a way I find interesting (usually for the fewes
 Additionally, there is a `dayN.txt` file that contains the input for that day, and `dayN_test.txt` that contains the test input.
 
 ## Times
-| Day | Star 1   | Star 2   | Total    |
+| Day | Star 1   | Star 2   | Total|
 |-----|----------|----------|----------|
 | 1   | 0:02:38 | 0:00:21 | 0:02:59 |
+| 2   | 0:09:29| 0:04:32| 0:14:01|
+| 3   | 0:06:40| 0:19:31 | 0:26:11|
 
-## Use of AI
-No AI Used!
 
 # Desmos
 After solving in Python, I sometimes attempt the puzzles in Desmos for fun, also attempting to use the fewest lines.
 
 They can be found here:
 - [Day 1](https://www.desmos.com/calculator/sfugsvcgry)
+- [Day 2](https://www.desmos.com/calculator/s85ey7mv2r)
